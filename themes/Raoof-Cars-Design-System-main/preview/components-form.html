@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 24px; background:#FBF8F2; font-family:'Tajawal'; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  label { display:block; font-size:13px; font-weight:600; color:#1F1B16; margin-bottom: 6px; }
+  .field {
+    width: 100%;
+    border: 1px solid #D9D2C4;
+    background: white;
+    padding: 12px 14px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    color: #1F1B16;
+    border-radius: 4px;
+    transition: border-color 220ms;
+  }
+  .field:focus { outline: 2px solid #D4A017; outline-offset: 2px; border-color: #D4A017; }
+  select.field { background-image: linear-gradient(45deg, transparent 50%, #8A857B 50%), linear-gradient(135deg, #8A857B 50%, transparent 50%); background-position: calc(0% + 14px) 50%, calc(0% + 19px) 50%; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }
+  .full { grid-column: 1 / -1; }
+</style></head><body>
+  <div class="grid">
+    <div><label>مكان الاستلام</label><input class="field" placeholder="فيينا - فندق إنتركونتيننتال"></div>
+    <div><label>الوجهة</label><input class="field" placeholder="ميونخ"></div>
+    <div><label>تاريخ الانطلاق</label><input class="field" type="date" value="2026-05-12"></div>
+    <div><label>نوع الخدمة</label><select class="field"><option>مع سائق</option><option>بدون سائق</option><option>استقبال مطار</option></select></div>
+    <div class="full"><label>الاسم الكامل</label><input class="field" placeholder="الاسم الكامل"></div>
+  </div>
+</body></html>

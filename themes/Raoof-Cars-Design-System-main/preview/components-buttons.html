@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 28px; background:#F5F0E8; }
+  .group { display:flex; gap:12px; flex-wrap: wrap; margin-bottom: 18px; align-items:center;}
+  .btn {
+    font-family: 'Tajawal', sans-serif; font-weight: 700;
+    font-size: 16px;
+    padding: 14px 28px;
+    border: 0; cursor: pointer;
+    transition: background 220ms cubic-bezier(.22,.61,.36,1), color 220ms;
+    border-radius: 4px;
+  }
+  .btn-primary { background:#D4A017; color:#111111; }
+  .btn-primary:hover { background:#E5B82E; }
+  .btn-outline { background:transparent; color:#D4A017; border:1.5px solid #D4A017; }
+  .btn-outline:hover { background:#D4A017; color:#111111; }
+  .btn-dark { background:#111111; color:#F5F0E8; }
+  .btn-ghost { background: transparent; color:#1F1B16; }
+  .btn-whatsapp { background:#25D366; color:white; border-radius:999px; padding: 12px 22px; }
+  .meta { font-family: ui-monospace, monospace; font-size: 11px; color: #8A857B; }
+</style></head><body>
+  <div class="group">
+    <button class="btn btn-primary">احجز الآن</button>
+    <button class="btn btn-outline">شاهد الأسطول</button>
+    <button class="btn btn-dark">تواصل معنا</button>
+  </div>
+  <div class="group">
+    <button class="btn btn-primary" style="font-size:14px;padding:10px 18px">حجز سريع</button>
+    <button class="btn btn-ghost" style="font-size:14px;padding:10px 18px">إلغاء</button>
+    <button class="btn btn-whatsapp">واتساب</button>
+  </div>
+  <div class="meta">primary · outline · dark · ghost · whatsapp — radius 4px (pill only on whatsapp)</div>
+</body></html>

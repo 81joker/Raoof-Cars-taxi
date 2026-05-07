@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 28px; }
+  .row { display:flex; gap: 14px; align-items: flex-end; margin-bottom: 22px; flex-wrap: wrap;}
+  .tile { background: white; border: 1px solid #D9D2C4; padding: 14px 16px; min-width: 110px; font-family: 'Tajawal'; font-size: 12px; color: #4A463E; }
+  .label-mono { display: block; color: #8A857B; margin-top: 4px; }
+  .shadow-row .tile { background:#FBF8F2; border:none; height: 70px; display:flex; align-items:center; justify-content:center; }
+</style></head><body>
+  <div class="row">
+    <div class="tile" style="border-radius:2px">2px<span class="label-mono">--r-sm</span></div>
+    <div class="tile" style="border-radius:4px">4px<span class="label-mono">--r-md</span></div>
+    <div class="tile" style="border-radius:8px">8px<span class="label-mono">--r-lg</span></div>
+    <div class="tile" style="border-radius:12px">12px<span class="label-mono">--r-xl</span></div>
+    <div class="tile" style="border-radius:999px;padding:8px 18px">pill<span class="label-mono">--r-pill</span></div>
+  </div>
+  <div class="row shadow-row">
+    <div class="tile" style="box-shadow:0 1px 2px rgba(17,17,17,.06)">xs</div>
+    <div class="tile" style="box-shadow:0 2px 8px rgba(17,17,17,.06),0 1px 2px rgba(17,17,17,.04)">sm</div>
+    <div class="tile" style="box-shadow:0 8px 24px rgba(17,17,17,.08),0 2px 6px rgba(17,17,17,.04)">md</div>
+    <div class="tile" style="box-shadow:0 16px 40px rgba(17,17,17,.12),0 4px 10px rgba(17,17,17,.06)">lg</div>
+    <div class="tile" style="box-shadow:0 8px 24px rgba(212,160,23,.22);background:#fff">gold-glow</div>
+  </div>
+</body></html>

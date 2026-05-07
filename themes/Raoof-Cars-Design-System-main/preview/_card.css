@@ -1,0 +1,57 @@
+/* Shared styles for Design System preview cards (preview/*.html).
+   Each card is rendered ~700×var height in the Design System tab. */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Cairo:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@1,700&display=swap');
+@import url('../colors_and_type.css');
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font-arabic);
+  background: var(--raoof-paper);
+  color: var(--raoof-charcoal);
+  padding: 24px;
+  min-height: 100vh;
+}
+.card-grid {
+  display: grid;
+  gap: 16px;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  border: 1px solid var(--raoof-line);
+  background: white;
+}
+.swatch-color {
+  height: 64px;
+  width: 100%;
+}
+.swatch-meta {
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.swatch-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--raoof-charcoal);
+  font-family: var(--font-arabic);
+}
+.swatch-hex {
+  font-size: 11px;
+  color: var(--raoof-stone);
+  font-family: ui-monospace, "SF Mono", monospace;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.label-mono {
+  font-family: ui-monospace, "SF Mono", monospace;
+  font-size: 11px;
+  color: var(--raoof-stone);
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 16px; background:#F5F0E8; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .img {
+    aspect-ratio: 4/3; background-size: cover; background-position: center;
+    position: relative; overflow:hidden;
+  }
+  .img::after {
+    content:''; position:absolute; inset:0;
+    background: linear-gradient(180deg, transparent 40%, rgba(17,17,17,0.55) 100%);
+  }
+  .cap {
+    position:absolute; bottom:8px; right:10px; left:10px; z-index:1;
+    color:#F5F0E8; font-family:'Tajawal'; font-size:12px; font-weight:600;
+  }
+  .note { grid-column: 1 / -1; font-family:'Tajawal'; font-size:12px; color:#4A463E; line-height:1.6; }
+</style></head><body>
+  <div class="grid">
+    <div class="img" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800')"><div class="cap">European road · golden hour</div></div>
+    <div class="img" style="background-image:url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800')"><div class="cap">Luxury sedan · cinematic</div></div>
+    <div class="img" style="background-image:url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800')"><div class="cap">Chauffeur · respectful</div></div>
+    <div class="img" style="background-image:url('https://images.unsplash.com/photo-1556122071-e404eaedb77f?w=800')"><div class="cap">Airport pickup</div></div>
+    <div class="img" style="background-image:url('https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800')"><div class="cap">Door / hand · VIP detail</div></div>
+    <div class="img" style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800')"><div class="cap">Open European road</div></div>
+    <div class="note"><strong>Imagery direction:</strong> warm golden-hour light, cinematic dark/saturated tones. Always with a 35–55% black-to-transparent gradient overlay so any overlay text reads. Never bright stock-photo blue, never bare bright daylight. Subjects: cars, drivers, road, doors/details — never groups of smiling people.</div>
+  </div>
+</body></html>
